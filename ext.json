@@ -1,0 +1,18 @@
+{
+  "identifier": "custom.theme.d2638816a30c87c9cc98eaf1",
+  "name": "Lagoon",
+  "version": "1.0.0",
+  "description": "Lagoon theme for Standard Notes",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "main": "theme.css",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#67def4",
+    "foreground_color": "#000000",
+    "border_color": "#33545e"
+  },
+  "url": "https://kieran.colfer.net/Standard-Notes-Lagoon/theme.css",
+  "latest_url": "https://kieran.colfer.net/Standard-Notes-Lagoon/ext.json",
+  "download_url": "https://kieran.colfer.net/Standard-Notes-Lagoon/theme.zip"
+}
