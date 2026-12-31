@@ -8,4 +8,4 @@ A calm, low-glare dark theme for Standard Notes that keeps long writing sessions
 https://kieran.colfer.net/Standard-Notes-Lagoon/ext.json
 
 ## How to install
-In Standard Notes on web or desktop, open Preferences → Plugins → Install Custom Plugin. Paste the install link, select Install, check the details under Confirm Extension and select Install again.
+In Standard Notes on desktop or mobile, open Preferences → Plugins → Install Custom Plugin. Paste the install link, select Install, check the details under Confirm Extension and select Install again.
